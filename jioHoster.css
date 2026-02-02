@@ -1,0 +1,230 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    scrollbar-width:none;
+    font-family:sans-serif;
+    color:white;
+}
+body{
+    display:flex;
+    background-color: black;
+}
+nav{
+    width:10%;
+    background-color: rgba(0, 0, 0, 0.815);
+    height:100vh;
+    position:fixed;
+}
+.logo{
+    height:3.3rem;
+    width:70%;
+    margin:1rem;
+}
+.logo img{
+    height:100%;
+}
+.catogaries{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    width:80%;
+    height:calc(100%-3.3rem);
+}
+i{
+    font-size:1.5rem;
+    color:white;
+}
+.catogaries ul{
+    list-style-type: none;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+}
+li{
+    margin:18px 0px;
+}
+li img{
+    height:38px;
+    
+}
+
+
+/* Main Content Starts here */
+
+main{
+    min-height:94vh;
+    min-width:100%;
+}
+.hilightmovie{
+    width:92vw;
+    height:91vh;
+}
+.backgroundmovie{
+    margin-top:2%;
+    margin-left:10%;
+    min-height:94vh;
+    width:98.5%;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-image:linear-gradient(to right, rgb(0, 0, 0), transparent,transparent),url(https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/1927/1759750321927-i);
+}
+.frontground{
+    display:flex;
+    flex-direction: column;
+    height:max-content;
+    width:500px;
+    position:relative;
+    top:-400px;
+    left:140px;
+    color:white;
+}
+.frontground img{
+    height:50px;
+    width:200px;
+}
+.frontground a{
+    text-decoration: none;
+    color:#1492ff;
+    font-weight: 700;
+    margin:8px;
+}
+.list{
+    margin-top:12px;
+}
+.list ul{
+    display:flex;
+    gap:20px;
+    margin-left:12px;
+}
+#moviedescription{
+    margin-top:12px;
+    width:400px;
+    color:rgba(255, 255, 255, 0.658);
+}
+#movietype{
+    display:flex;
+    margin-top:12px;
+    gap:8px;
+}
+#movietype hr{
+    background-color:rgba(255, 255, 255, 0.388);
+}
+#watchbutton{
+    width:65%;
+    font-size:16px;
+    padding:15px;
+    border-radius:8px;
+    color:white;
+    background-image:linear-gradient(to right,rgb(51, 132, 252),rgb(0, 98, 255),rgb(247, 0, 255));
+    border:none;
+    margin-top:12px;
+    font-weight: 700;
+}
+#watchbutton i,#addbutton i{
+    font-size:16px;
+}
+#addbutton{
+    padding:15px;
+    background-color:rgba(255, 255, 255, 0.178);
+    border:none;
+    border-radius:8px;
+}
+
+
+/* Continue Watching */
+
+.continuewatching{
+    min-width:80vw;
+    background-color:black;
+    margin-left:11%;
+    margin-top:5%;
+}
+.scrollmovies{
+    width:100%;
+    height:300px;
+    display:flex;
+    gap:15px;
+    overflow-x:scroll;
+    overflow-y: hidden;
+}
+.movie{
+    height:100%;
+    min-width:380px;
+    margin:8px;
+}
+.movieimage{
+    height:80%;
+    width:100%;
+    border-radius:8px;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+}
+.moviename{
+    font-weight:600;
+    font-size:20px;
+    padding:5px 10px;
+}
+.moviewatched{
+    padding:0 10px;
+    color:rgba(255, 255, 255, 0.575);
+}
+
+/* Recent Releases */
+
+.recentscrollmovies{
+    height:450px;
+    padding:60px;
+}
+.newmovie{
+    height:90%;
+    min-width:200px;
+    border-radius:8px;
+    border:1px solid white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.newmovie:hover{
+    transform:scaleX(1.6) scaleY(1.4);
+    border:2px solid white;
+}
+
+/* Footer here */
+
+.divisionone{
+    display:flex;
+    margin-left:10%;
+    justify-content: space-around;
+}
+ul{
+    list-style-type: none;
+}
+li{
+    color:rgba(255, 255, 255, 0.53);
+}
+.subdivision2 ul{
+    list-style-type:"✓  ";
+    padding-left:20px;
+}
+.subdivision4 i{
+    padding:20px;
+}
+.divisiontwo{
+    display:flex;
+    margin-left:10%;
+    justify-content: space-between;
+}
+.divisiontwo p,pre{
+    padding:3px;
+    padding-top:10px;
+    color:rgba(255, 255, 255, 0.53);
+}
+.right{
+    display:flex;
+    width:30%;
+}
+.right img{
+    width:50%;
+}
